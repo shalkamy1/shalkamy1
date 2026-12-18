@@ -48,4 +48,4 @@ Merged contributions to [tensorpass/aiconnect](https://github.com/tensorpass/aic
 
 ## GitHub stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=shalkamy1&theme=dark) ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shalkamy1&theme=dark&layout=compact)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=shalkamy1&theme=dark&hide_rank=true) ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shalkamy1&theme=dark&layout=compact)
