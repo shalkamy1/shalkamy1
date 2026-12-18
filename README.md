@@ -20,7 +20,7 @@ My graduation project at the Egyptian Russian University. It covers course regis
 
 `Laravel` `React` `TypeScript` `WebSockets` `Gemini`
 
-[API](https://github.com/shalkamy1/edusphere_backend) · [Web portal](https://github.com/shalkamy1/universe-animated)
+[API](https://github.com/shalkamy1/edusphere_backend) · [Web portal](https://github.com/shalkamy1/universe-animated) · [Admin panel](https://github.com/shalkamy1/app)
 
 ### Dynamic Pricing Platform
 A Laravel admin platform with four configurable pricing strategies and a live price preview, connected to a FastAPI service that serves an XGBoost price-prediction model.
