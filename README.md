@@ -16,11 +16,11 @@ A LangGraph pipeline of specialised agents covers technicals, news sentiment, fa
 [Backend](https://github.com/shalkamy1/stock_iq_mutli_agents) · [Dashboard](https://github.com/shalkamy1/stockIq) · [Live demo](https://stock-iq-theta.vercel.app)
 
 ### EduSphere: university management system
-My graduation project at the Egyptian Russian University. It covers course registration with prerequisite checks, GPA and transcripts, QR attendance, real-time notifications, and an AI academic advisor that reads the student's record.
+Graduation project at the Egyptian Russian University. I built the Laravel API and the admin panel; the user portal was built by another developer. The API covers course registration with prerequisite checks, GPA and transcripts, QR attendance, real-time notifications, and an AI academic advisor that reads the student's record.
 
 `Laravel` `React` `TypeScript` `WebSockets` `Gemini`
 
-[API](https://github.com/shalkamy1/edusphere_backend) · [Web portal](https://github.com/shalkamy1/universe-animated) · [Admin panel](https://github.com/shalkamy1/app)
+[API](https://github.com/shalkamy1/edusphere_backend) · [Admin panel](https://github.com/shalkamy1/app)
 
 ### Dynamic Pricing Platform
 A Laravel admin platform with four configurable pricing strategies and a live price preview, connected to a FastAPI service that serves an XGBoost price-prediction model.
