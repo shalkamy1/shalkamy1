@@ -33,6 +33,7 @@ A Laravel admin platform with four configurable pricing strategies and a live pr
 
 Merged contributions to [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect), a TypeScript SDK for AI chat on websites:
 
+- [#765](https://github.com/tensorpass/aiconnect/pull/765): sites without React can now show tool results, such as products and prices, as their own cards through the Web Components.
 - [#208](https://github.com/tensorpass/aiconnect/pull/208): Gemini failures that happen mid-stream now reach the SDK as a typed error with its status.
 - [#207](https://github.com/tensorpass/aiconnect/pull/207): the React chat hook stops the running answer when its component unmounts.
 
